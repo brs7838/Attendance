@@ -1,0 +1,5 @@
+{
+  "name": "Attendance Management",
+  "description": "A modern web application to manage employee attendance with clock-in and clock-out functionality.",
+  "requestFramePermissions": []
+}
